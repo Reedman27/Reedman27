@@ -1,6 +1,6 @@
 <table>
 <tr>
-<td width="240"><img src="mascot.svg" alt="A little retro terminal robot waving and holding a wrench" width="240"></td>
+<td width="220"><img src="lilguy.svg" alt="A pixel-art guy in a teal cap holding a wrench" width="220"></td>
 <td>
 <h1>Reedman27</h1>
 <p>Based in the United States. I build Linux desktop software, Window Maker add-ons, Discord tools and games. Most of it is free and open source, and most of it runs fine on modest hardware.</p>
