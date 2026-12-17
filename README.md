@@ -45,11 +45,11 @@
 ### Web
 
 - **wikiblog** ([Forgejo](https://serverhat.tail973a97.ts.net:8443/Reedman27/wikiblog)): my blog, written in Rust
-- **website** ([Forgejo](https://serverhat.tail973a97.ts.net:8443/Reedman27/website)): my website
+- **website** ([Live site](https://reedman27.github.io/website/) · [GitHub](https://github.com/Reedman27/website) · [Forgejo](https://serverhat.tail973a97.ts.net:8443/Reedman27/website)): my website, a single page in my Sunset colours
 
 ## Links
 
-- [Website](https://sites.google.com/view/reedman27/landing-page)
+- [Website](https://reedman27.github.io/website/)
 - [Reedmuhn Foundation](https://serverhat.tail973a97.ts.net:8443/reedmuhn-foundation)
 - [Forgejo (my own server)](https://serverhat.tail973a97.ts.net:8443/Reedman27)
 - [GitHub](https://github.com/Reedman27)
