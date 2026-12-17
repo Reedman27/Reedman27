@@ -30,11 +30,17 @@
 - **[ironworks](https://serverhat.tail973a97.ts.net:8443/Reedman27/ironworks)**: a free, open-source Roblox game about building, deploying and flying modular powered armor, with no monetization
 - **[initwars](https://serverhat.tail973a97.ts.net:8443/Reedman27/initwars)**: a 1990s-style UNIX arcade shooter in C and SDL2 where you play one of the last init systems fighting systemd
 - **[World-conquer](https://serverhat.tail973a97.ts.net:8443/Reedman27/World-conquer)**: a country conquest and diplomacy game, playable in a terminal or a browser
+- **[skyframe](https://serverhat.tail973a97.ts.net:8443/Reedman27/skyframe)**: a 3D aircraft sandbox in C++ and raylib with 20 planes, procedural terrain, weather and saved replays
 - **[uno-conquer](https://serverhat.tail973a97.ts.net:8443/Reedman27/uno-conquer)**: the bad old version of World Conqueror, under the UNO Reverse Public License
 
 ### Discord
 
 - **[Reedmuhn-bot](https://serverhat.tail973a97.ts.net:8443/Reedman27/Reedmuhn-bot)**: a Discord moderation and community bot with a full web dashboard
+- **[wmdiscord](https://serverhat.tail973a97.ts.net:8443/Reedman27/wmdiscord)**: a Discord voice overlay for Window Maker that shows who is talking, even over a full-screen game
+
+### Music
+
+- **[slidelab](https://serverhat.tail973a97.ts.net:8443/Reedman27/slidelab)**: a trombone simulator in C and SDL2 with a real slide, F and G♭ triggers, five instruments and physics-based pitch
 
 ### Web
 
