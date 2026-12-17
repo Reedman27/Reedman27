@@ -49,6 +49,6 @@
 
 ## Links
 
-- Website: <https://sites.google.com/view/reedman27/landing-page>
-- Reedmuhn Foundation: <https://serverhat.tail973a97.ts.net:8443/reedmuhn-foundation>
-- GitHub: <https://github.com/Reedman27>
+- [Website](https://sites.google.com/view/reedman27/landing-page)
+- [Reedmuhn Foundation](https://serverhat.tail973a97.ts.net:8443/reedmuhn-foundation)
+- [GitHub](https://github.com/Reedman27)
