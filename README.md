@@ -23,7 +23,7 @@
 - **dockapps-collection** ([GitHub](https://github.com/Reedman27/dockapps-collection) · [Forgejo](https://serverhat.tail973a97.ts.net:8443/Reedman27/dockapps-collection)): small, themeable Window Maker dockapps in plain C and Xlib for volume, media and battery
 - **linux-assistant** ([GitHub](https://github.com/Reedman27/linux-assistant) · [Forgejo](https://serverhat.tail973a97.ts.net:8443/Reedman27/linux-assistant)): a local Linux help assistant that answers questions from distro wikis with RAG and a fine-tuned TinyLlama
 - **linux-setup-scripts** ([GitHub](https://github.com/Reedman27/linux-setup-scripts) · [Forgejo](https://serverhat.tail973a97.ts.net:8443/Reedman27/linux-setup-scripts)): scripts that take a fresh Ubuntu, Pop!_OS, Vanilla OS or EndeavourOS install to a usable workstation
-- **district-linux** ([GitHub](https://github.com/Reedman27/district-linux) · [Forgejo](https://serverhat.tail973a97.ts.net:8443/Reedman27/district-linux)): managed AlmaLinux 10 school workstations for reused hardware, with an unattended Kickstart install, Ansible and USB device control
+- **district-linux** ([Forgejo](https://serverhat.tail973a97.ts.net:8443/Reedman27/district-linux) · [GitHub mirror](https://github.com/Reedman27/district-linux)): managed AlmaLinux 10 school workstations for reused hardware, with an unattended Kickstart install, Ansible and USB device control
 - **reedman-overlay** ([GitHub](https://github.com/Reedman27/reedman-overlay)): native packages for my software across eight Linux distributions
 
 ### Games
